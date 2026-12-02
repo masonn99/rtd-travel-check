@@ -672,6 +672,10 @@
     "notes": "There is no e-visa or visa on arrival. You must apply for a visa prior to travel by sending required documents via FedEx or dropping them off in person, with processing taking 7-10 days."
   },
   {
+    "country": "Ecuador",
+    "visaRequirement": "E-Visa",
+    "duration": "",
+    "notes": "Visa applications are processed online via the official link. The required visa type depends on the intended activities in Ecuador."
     "country": "Liberia",
     "visaRequirement": "Visa required",
     "duration": "",
