@@ -1,0 +1,16 @@
+name: Validate data.json
+
+on:
+  pull_request:
+    paths: ["data.json"]
+  push:
+    branches: [main]
+    paths: ["data.json"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check data.json is valid JSON
+        run: python3 -c "import json; d = json.load(open('data.json')); assert isinstance(d, list); print(f'OK: {len(d)} entries')"
