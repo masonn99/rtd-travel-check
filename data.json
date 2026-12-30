@@ -682,5 +682,17 @@
     "visaRequirement": "Visa required",
     "duration": "",
     "notes": "You may submit the application documents for review, and a final decision will be made after reviewing the documents and original Travel Document."
+  },
+  {
+    "country": "Paraguay",
+    "visaRequirement": "Visa required",
+    "duration": "",
+    "notes": "The consulate stated that individuals with Algerian nationality require a visa to enter Paraguay regardless of which country issued their travel document."
+  },
+  {
+    "country": "Zimbabwe",
+    "visaRequirement": "E-Visa",
+    "duration": "",
+    "notes": "Zimbabwe accepts the US Refugee Travel Document for entry, but a visa must be applied for online prior to travel."
   }
 ]
